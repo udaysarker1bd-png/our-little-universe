@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Our Little Universe 🌙</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;overflow:hidden;color:#fff;font-family:Georgia,serif;background:radial-gradient(ellipse at 50% 110%,#28345b 0,#10172f 45%,#070b18 100%)}
+body:before{content:"";position:fixed;inset:0;background-image:radial-gradient(2px 2px at 20% 30%,#fff 98%,transparent),radial-gradient(1px 1px at 70% 20%,#fff 98%,transparent),radial-gradient(2px 2px at 85% 65%,#fff 98%,transparent),radial-gradient(1px 1px at 35% 80%,#fff 98%,transparent),radial-gradient(1px 1px at 55% 45%,#fff 98%,transparent);background-size:230px 190px;opacity:.75}
+main{position:relative;width:min(90%,520px);padding:42px 24px;text-align:center;border:1px solid #ffffff24;border-radius:26px;background:#111a30e8;box-shadow:0 20px 80px #0008;backdrop-filter:blur(8px)}
+.moon{font-size:42px;margin-bottom:16px}h1{font-size:clamp(30px,7vw,44px);font-weight:normal;margin:8px 0 18px}p{font-size:18px;line-height:1.7;color:#e3e7f5}.buttons{display:flex;justify-content:center;align-items:center;gap:16px;margin-top:30px;min-height:70px;flex-wrap:wrap}button{border:0;border-radius:999px;padding:14px 30px;font-size:17px;font-weight:bold;cursor:pointer;transition:transform .25s,opacity .25s}#yes{background:#f4d7e6;color:#42253a}#no{background:#293650;color:white;border:1px solid #ffffff30}#welcome{display:none}.heart{color:#ff9fca;font-size:25px}.signature{margin-top:24px;color:#f5c9df}
+</style></head>
+<body><main><section id="ask"><div class="moon">🌙</div><h1>Will you marry me?</h1><p>Rima, I made a little universe just for you.</p><div class="buttons"><button id="yes" type="button">Yes ❤️</button><button id="no" type="button">No</button></div></section><section id="welcome"><div class="moon">✨</div><h1>Our Little Universe</h1><p>Welcome to our little world, Rima. Just you, me, and a thousand memories yet to come. <span class="heart">❤️</span></p><p class="signature">— Uday</p></section></main>
+<script>
+let scale=1;const yes=document.getElementById('yes'),no=document.getElementById('no');
+no.addEventListener('click',()=>{scale=Math.min(scale+.18,2.4);yes.style.transform='scale('+scale+')';no.style.transform='scale('+Math.max(.65,1-(scale-1)*.35)+')'});
+yes.addEventListener('click',()=>{document.getElementById('ask').style.display='none';document.getElementById('welcome').style.display='block'});
+</script></body></html>
